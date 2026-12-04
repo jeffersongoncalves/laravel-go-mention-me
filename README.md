@@ -2,6 +2,10 @@
 
 # Laravel Go Mention Me
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mention-me?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mention-me/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mention-me/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mention-me/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-mention-me?style=flat-square)](LICENSE.md)
+
 [Mention Me](https://www.mention-me.com) referral API client for [Laravel for Go](https://laravel.com/go). It covers:
 
 - referrer offers
